@@ -1,0 +1,25 @@
+Order_ID,Region,Category,Product,Sales,Quantity,Profit,Month,Year
+1001,North India,Electronics,Laptop,85000,2,12000,January,2024
+1002,South India,Clothing,T-Shirt,1500,10,400,January,2024
+1003,West India,Electronics,Phone,45000,3,6000,January,2024
+1004,East India,Furniture,Chair,8000,5,1200,January,2024
+1005,North India,Clothing,Jeans,3200,8,800,February,2024
+1006,South India,Electronics,Laptop,92000,1,14000,February,2024
+1007,West India,Furniture,Table,15000,2,2500,February,2024
+1008,East India,Electronics,Phone,38000,2,5000,February,2024
+1009,North India,Electronics,Tablet,25000,4,3500,March,2024
+1010,South India,Furniture,Sofa,32000,1,5000,March,2024
+1011,West India,Clothing,Shirt,2800,12,700,March,2024
+1012,East India,Electronics,Laptop,78000,1,11000,March,2024
+1013,North India,Electronics,Phone,52000,3,7000,April,2024
+1014,South India,Clothing,Dress,4500,6,900,April,2024
+1015,West India,Electronics,Laptop,89000,2,13000,April,2024
+1016,East India,Furniture,Chair,9500,4,1400,April,2024
+1017,North India,Furniture,Table,18000,3,2800,May,2024
+1018,South India,Electronics,Tablet,22000,5,3000,May,2024
+1019,West India,Electronics,Phone,41000,2,5500,May,2024
+1020,East India,Clothing,T-Shirt,1800,15,500,May,2024
+1021,North India,Electronics,Laptop,95000,2,15000,June,2024
+1022,South India,Furniture,Sofa,35000,1,5500,June,2024
+1023,West India,Clothing,Jeans,4100,9,1000,June,2024
+1024,East India,Electronics,Phone,47000,3,6500,June,2024
